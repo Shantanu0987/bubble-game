@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-style: italic;
+  text-transform: capitalize;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  background-color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#panel {
+  height: 80%;
+  width: 80%;
+  background-color: #fff;
+  border-radius: 5px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+/*                       this is panal top */
+#ptop {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  background-color: gray;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 50px;
+  border: 5px solid rgb(237, 230, 230);
+  border-bottom: 0;
+}
+.elem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+}
+.box {
+  width: 50px;
+  height: 40px;
+  background-color: white;
+  color: black;
+  padding: 10px 15px;
+  font-weight: 700;
+  border-radius: 5px;
+}
+/* this is panal bottom */
+
+#pbtm {
+  display: flex;
+  gap: 20px;
+  padding: 20px 20px 20px 20px;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+  scroll-behavior: auto;
+}
+:root {
+  --size: 70px; /* change bubble size */
+  --color: #4aa3ff; /* bubble color */
+}
+.bubble {
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.18), var(--color));
+  box-shadow: 0 20px 35px rgba(10, 40, 80, 0.12),
+    0 6px 12px rgba(10, 40, 80, 0.06);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  transform: translateY(0);
+  cursor: grab;
+}
+.scored {
+  margin-top: 100px;
+}
+span {
+  color: red;
+  font-size: 50px;
+  margin-left: 10px;
+}
